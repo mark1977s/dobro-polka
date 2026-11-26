@@ -1,32 +1,18 @@
-# React + TypeScript + Vite
+# Добрая полка
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Сервис адресной передачи продуктов с истекающим сроком годности от магазина у дома напрямую нуждающимся — без затрат на логистику и вывоз на распределительные центры.
 
-Currently, two official plugins are available:
+## Идея и отличие от B2B-агрегаторов
+Крупным фондам невыгодно забирать по 3–5 позиций скоропорта из каждого магазина у дома: транспортные расходы перекрывают стоимость товаров. **«Добрая полка»** решает задачу **«последней мили»** прямо в торговой точке:
+1. **Сотрудник / директор магазина** за 15 секунд заносит товары с подходящим сроком годности в каталог.
+2. **Верифицированный благополучатель** из соседнего дома видит остатки в реальном времени, бронирует позицию на ограниченное время и забирает её на кассе по цифровому коду.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Ссылки
+* **Скачать Android APK:** [Releases → v1.0.0](https://github.com/mark1977s/dobro-polka/releases/tag/v1.0.0)
+* **Живое веб-демо:** https://mark1977s.github.io/dobro-polka/
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
-
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Стек технологий
+* **Frontend:** React, TypeScript, Vite, Tailwind CSS
+* **Mobile (Android):** Capacitor (`android/` — нативный проект для сборки `.apk`)
+* **Архитектура демо:** мгновенное переключение ролей («Кабинет директора» ↔ «Витрина благополучателя») для проверки полного цикла работы без развёртывания бэкенда.
+* 
